@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*_env/
+.uv/
+.cache/
+your_project/results/
+checkpoints/
+wandb/
+*.log
+.DS_Store
+.ipynb_checkpoints/
